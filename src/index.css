@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Vite 初期CSSの制限を解除 ===== */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+#root {
+  max-width: none;   /* ← 1280px の上限を撤廃 */
+  margin: 0;
+  padding: 0;        /* ← 2rem の余白も撤廃 */
+}
+
+/* ===== グローバル背景をページ全体に適用 ===== */
+body {
+  /* Tailwindで薄い青のグラデ背景＆読みやすい文字色 */
+  @apply bg-gradient-to-br from-sky-50 via-indigo-50 to-sky-50 text-slate-800;
+}
